@@ -66,11 +66,11 @@ Generation runs over every entry in `sentences.json` that has no image yet. Each
 
 ### Layout
 
-Reference screenshots (stored outside the repo):
+Reference screenshots (not committed; add them under `docs/reference/` if you want them alongside this doc):
 
-* `/Users/dklmn/.cursor/projects/Users-dklmn-Projects-production-ai-agents-for-media-generation/assets/image-90115ce5-541e-4bfd-809b-fda18c1c95a9.jpg`: card with an image, word, short definition, and example sentence (a card-style layout to follow).
-* `/Users/dklmn/.cursor/projects/Users-dklmn-Projects-production-ai-agents-for-media-generation/assets/image-376dbba6-8313-421b-8a8b-b8410da9d43d.jpg`: "New word" card with the word and a "Want to learn it?" prompt.
-* `/Users/dklmn/.cursor/projects/Users-dklmn-Projects-production-ai-agents-for-media-generation/assets/image-e144a858-c211-4449-a957-7a0c717f1731.png`: expanded word view with an overview and examples in context.
+* `docs/reference/card-with-image.jpg`: card with an image, word, short definition, and example sentence (a card-style layout to follow).
+* `docs/reference/new-word-card.jpg`: "New word" card with the word and a "Want to learn it?" prompt.
+* `docs/reference/expanded-word.png`: expanded word view with an overview and examples in context.
 
 These are visual references, not a spec. The idea is a similar clean dark card with the image at the top and the text below.
 
