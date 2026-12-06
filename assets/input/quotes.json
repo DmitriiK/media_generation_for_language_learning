@@ -1,0 +1,207 @@
+[
+  {
+    "text": "Damlaya damlaya göl olur.",
+    "verbs": [
+      "olmak"
+    ],
+    "source_type": "proverb",
+    "source_note": "atasözü"
+  },
+  {
+    "text": "Gülme komşuna, gelir başına.",
+    "verbs": [
+      "gülmek",
+      "gelmek"
+    ],
+    "source_type": "proverb",
+    "source_note": "atasözü"
+  },
+  {
+    "text": "Ye kürküm ye!",
+    "verbs": [
+      "yemek"
+    ],
+    "source_type": "proverb",
+    "source_note": "Nasreddin Hoca fıkrası"
+  },
+  {
+    "text": "Üzüm yemek mi, bağcıyı dövmek mi?",
+    "verbs": [
+      "yemek",
+      "dövmek"
+    ],
+    "source_type": "proverb",
+    "source_note": "atasözü"
+  },
+  {
+    "text": "Ateş düştüğü yeri yakar.",
+    "verbs": [
+      "düşmek",
+      "yakmak"
+    ],
+    "source_type": "proverb",
+    "source_note": "atasözü"
+  },
+  {
+    "text": "Düşenin dostu olmaz.",
+    "verbs": [
+      "düşmek",
+      "olmak"
+    ],
+    "source_type": "proverb",
+    "source_note": "atasözü"
+  },
+  {
+    "text": "Erken kalkan yol alır.",
+    "verbs": [
+      "kalkmak",
+      "almak"
+    ],
+    "source_type": "proverb",
+    "source_note": "atasözü"
+  },
+  {
+    "text": "Ok yaydan çıktı.",
+    "verbs": [
+      "çıkmak"
+    ],
+    "source_type": "proverb",
+    "source_note": "atasözü"
+  },
+  {
+    "text": "Gülü seven dikenine katlanır.",
+    "verbs": [
+      "sevmek"
+    ],
+    "source_type": "proverb",
+    "source_note": "atasözü"
+  },
+  {
+    "text": "Sevelim, sevilelim, bu dünya kimseye kalmaz.",
+    "verbs": [
+      "sevmek",
+      "kalmak"
+    ],
+    "source_type": "poem",
+    "source_note": "Yunus Emre'ye atfedilir"
+  },
+  {
+    "text": "Sora sora Bağdat bulunur.",
+    "verbs": [
+      "bulunmak",
+      "sormak"
+    ],
+    "source_type": "proverb",
+    "source_note": "atasözü"
+  },
+  {
+    "text": "Su akar, yolunu bulur.",
+    "verbs": [
+      "bulmak"
+    ],
+    "source_type": "proverb",
+    "source_note": "atasözü"
+  },
+  {
+    "text": "Bekleyen derviş muradına ermiş.",
+    "verbs": [
+      "beklemek"
+    ],
+    "source_type": "proverb",
+    "source_note": "atasözü"
+  },
+  {
+    "text": "Ağlamayan çocuğa meme vermezler.",
+    "verbs": [
+      "ağlamak",
+      "vermek"
+    ],
+    "source_type": "proverb",
+    "source_note": "atasözü"
+  },
+  {
+    "text": "Bugünün işini yarına bırakma.",
+    "verbs": [
+      "bırakmak"
+    ],
+    "source_type": "proverb",
+    "source_note": "atasözü"
+  },
+  {
+    "text": "Terzi kendi söküğünü dikemez.",
+    "verbs": [
+      "dikmek"
+    ],
+    "source_type": "proverb",
+    "source_note": "atasözü"
+  },
+  {
+    "text": "Taşıma su ile değirmen dönmez.",
+    "verbs": [
+      "taşımak",
+      "dönmek"
+    ],
+    "source_type": "proverb",
+    "source_note": "atasözü"
+  },
+  {
+    "text": "Çok yaşayan bilmez, çok gezen bilir.",
+    "verbs": [
+      "yaşamak",
+      "bilmek",
+      "gezmek"
+    ],
+    "source_type": "proverb",
+    "source_note": "atasözü"
+  },
+  {
+    "text": "Aç ayı oynamaz.",
+    "verbs": [
+      "oynamak"
+    ],
+    "source_type": "proverb",
+    "source_note": "atasözü"
+  },
+  {
+    "text": "Yuvarlanan taş yosun tutmaz.",
+    "verbs": [
+      "tutmak"
+    ],
+    "source_type": "proverb",
+    "source_note": "atasözü"
+  },
+  {
+    "text": "İstanbul'u dinliyorum, gözlerim kapalı.",
+    "verbs": [
+      "dinlemek"
+    ],
+    "source_type": "poem",
+    "source_note": "Orhan Veli Kanık, \"İstanbul'u Dinliyorum\""
+  },
+  {
+    "text": "Yaşamak bir ağaç gibi tek ve hür.",
+    "verbs": [
+      "yaşamak"
+    ],
+    "source_type": "poem",
+    "source_note": "Nazım Hikmet, \"Davet\""
+  },
+  {
+    "text": "Bin düşün, bir söyle.",
+    "verbs": [
+      "düşünmek",
+      "söylemek"
+    ],
+    "source_type": "proverb",
+    "source_note": "atasözü"
+  },
+  {
+    "text": "Gelen gideni aratır.",
+    "verbs": [
+      "gelmek",
+      "gitmek"
+    ],
+    "source_type": "proverb",
+    "source_note": "atasözü"
+  }
+]
